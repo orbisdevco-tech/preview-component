@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Article preview component</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link href="./styles.css" rel="stylesheet" />
+  </head>
+  <body>
+    <main>
+      <article class="card">
+        <div class="card__img">
+          <img src="./images/drawers.jpg" alt="drawers picture" />
+        </div>
+
+        <div class="card__content">
+          <h2>
+            Shift the overall look and feel by adding these wonderful touches to
+            furniture in your home
+          </h2>
+
+          <p>
+            Ever been in a room and felt like something was missing? Perhaps it
+            felt slightly bare and uninviting. I’ve got some simple tips to help
+            you make any room feel complete.
+          </p>
+
+          <div class="card__footer">
+            <figure class="card__user-profile">
+              <img src="./images/avatar-michelle.jpg" alt="Michelle's Avatar" />
+              <div>
+                <span> Michelle Appleton </span>
+                <span> 28 Jun 2020 </span>
+              </div>
+            </figure>
+
+            <div class="share-toast hidden" aria-hidden="true">
+              <p>SHARE</p>
+              <img
+                src="./images/icon-facebook.svg"
+                alt=""
+                role="presentation"
+              />
+              <img src="./images/icon-twitter.svg" alt="" role="presentation" />
+              <img
+                src="./images/icon-pinterest.svg"
+                alt=""
+                role="presentation"
+              />
+            </div>
+
+            <button aria-label="Share Link" class="share-btn">
+              <img src="./images/icon-share.svg" role="presentation" alt="" />
+            </button>
+          </div>
+        </div>
+      </article>
+    </main>
+
+    <script src="./index.js" />
+  </body>
+</html>
